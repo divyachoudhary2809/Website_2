@@ -2,17 +2,59 @@
 <html lang="en">
 <head>
 <title>CV — Divya Choudhary</title>
-<meta name="description" content="Curriculum vitae: positions, education, fellowships and talks.">
+<meta name="description" content="Curriculum vitae: positions, education, fellowships, talks and teaching.">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;1,6..72,300;1,6..72,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+
+<style>
+/* ---------------------------------------------------------------
+   CV layout. Denser than the rest of the site: section rules
+   instead of a label gutter, one row per entry. Scoped to this
+   page, so style.css stays untouched.
+
+   Every entry follows exactly this shape — the year div MUST be
+   closed before the text div opens:
+
+     <div class="item"><div class="yr">2024</div><div class="it">Text</div></div>
+   --------------------------------------------------------------- */
+.cv-page .sec, .cv-page .hero{max-width:46rem}
+.cv-page .hero{padding:clamp(2rem,5vw,3.2rem) 0 1.6rem}
+.cv-page h1{margin-bottom:.5rem}
+
+.meta{font-family:var(--mono); font-size:.73rem; letter-spacing:.05em;
+      color:var(--muted); margin:0 0 1.1rem}
+.meta a{background:none; color:var(--accent)}
+.meta a:hover{text-decoration:underline}
+
+.sec{margin:0 0 2rem}
+.sec h2{
+  font-family:var(--mono); font-size:.67rem; font-weight:500;
+  letter-spacing:.2em; text-transform:uppercase; color:var(--muted);
+  margin:0 0 .7rem; padding-bottom:.4rem; border-bottom:1px solid var(--rule);
+}
+.item{display:grid; grid-template-columns:4.8rem minmax(0,1fr); gap:1.4rem; padding:.4rem 0}
+.yr{font-family:var(--mono); font-size:.7rem; letter-spacing:.04em;
+    color:var(--muted); padding-top:.34rem; white-space:nowrap}
+.it{line-height:1.45}
+.it b{font-weight:500}
+.it .sub{display:block; color:var(--muted); font-size:.92em; line-height:1.42; margin-top:.05rem}
+.it .dim{color:var(--muted)}
+.it .note{color:var(--muted); font-size:.85em; font-style:italic}
+.para{font-size:.97rem; line-height:1.6; margin:.15rem 0 0}
+.para i{color:var(--ink)}
+@media (max-width:560px){
+  .item{grid-template-columns:1fr; gap:.05rem; padding:.55rem 0}
+  .yr{padding-top:0}
+}
+</style>
 </head>
 <body>
 
-<!-- ===== header: same on every page. Edit the name here and in the other files. ===== -->
+<!-- ===== header: same on every page ===== -->
 <header class="site">
   <div class="site-inner">
     <a class="site-name" href="index.html">Divya&nbsp;Choudhary</a>
@@ -25,71 +67,116 @@
 </header>
 <div class="trenches" aria-hidden="true"></div>
 
-<main class="wrap">
+<main class="wrap cv-page">
+
   <section class="hero">
     <h1>Curriculum vitae</h1>
-    <!-- EDIT: upload cv.pdf next to these files and this button works. -->
-    <p class="lede">A short version is below.</p>
+    <p class="meta">
+      <a href="mailto:divyachoudhary@g.harvard.edu">divyachoudhary@g.harvard.edu</a>
+      &nbsp;&middot;&nbsp; ORCID <a href="https://orcid.org/0000-0002-8401-9037">0000-0002-8401-9037</a>
+    </p>
+    <!-- EDIT: upload cv.pdf next to these files and this button works -->
     <p><a class="dl" href="cv.pdf">Download full CV (PDF)</a></p>
   </section>
 
-  <div class="row">
-    <p class="label">Positions</p>
-    <div>
-      <!-- EDIT: check every year below before publishing. -->
-      <ul class="cv">
-        <li><span class="when">2024&ndash;present</span><span class="what"><b>HFSP Long-Term Fellow</b><span>Department of Systems Biology, Harvard Medical School, and Department of Molecular &amp; Cellular Biology, Harvard University. With Johan Paulsson and Ethan Garner.</span></span></li>
-      </ul>
-    </div>
-  </div>
+  <!-- ================= EDIT BELOW ================= -->
 
-  <div class="row">
-    <p class="label">Education</p>
-    <div>
-      <ul class="cv">
-        <li><span class="when">2020&ndash;2024</span><span class="what"><b>DPhil, Biochemistry</b><span>University of Oxford, Somerville College. With Stephan Uphoff and Kevin Foster.</span></span></li>
-        <li><span class="when">2016&ndash;2020</span><span class="what"><b>B.Tech, Chemical Engineering</b><span>Indian Institute of Technology Delhi.</span></span></li>
-      </ul>
+  <section class="sec">
+    <h2>Positions</h2>
+    <div class="item">
+      <div class="yr">2024&ndash;</div>
+      <div class="it"><b>HFSP Postdoctoral Fellow</b>
+        <span class="sub">Systems Biology, Harvard Medical School, and Molecular &amp; Cellular Biology, Harvard University. With Johan Paulsson and Ethan Garner.</span>
+      </div>
     </div>
-  </div>
+  </section>
 
-  <div class="row">
-    <p class="label">Fellowships<br>&amp; awards</p>
-    <div>
-      <ul class="cv">
-        <li><span class="when">2024</span><span class="what"><b>HFSP Long-Term Fellowship</b><span>Human Frontier Science Program.</span></span></li>
-        <li><span class="when">2018</span><span class="what"><b>Khorana Scholar</b><span>Summer research, Harvard School of Engineering and Applied Sciences.</span></span></li>
-        <li><span class="when">2019</span><span class="what"><b>Future Research Talent Award</b><span>Australian National University.</span></span></li>
-        <!-- EDIT: copy a <li> to add an award -->
-      </ul>
+  <section class="sec">
+    <h2>Education</h2>
+    <div class="item">
+      <div class="yr">2020&ndash;24</div>
+      <div class="it"><b>DPhil, Biochemistry</b>
+        <span class="sub">University of Oxford, Somerville College. With Stephan Uphoff and Kevin Foster.</span>
+      </div>
     </div>
-  </div>
+    <div class="item">
+      <div class="yr">2016&ndash;20</div>
+      <div class="it"><b>B.Tech, Chemical Engineering</b>
+        <span class="sub">Indian Institute of Technology Delhi.</span>
+      </div>
+    </div>
+    <div class="item">
+      <div class="yr">2018&ndash;20</div>
+      <div class="it"><b>Research training</b>
+        <span class="sub">Harvard SEAS, with Frank Doyle &middot; Harvard Medical School, with Johan Paulsson &middot; Australian National University, with Matthew Wilding &middot; University of Michigan, with Evan Snitkin &middot; University of Houston, with Marzia Cescon &middot; iGEM team, IIT Delhi.</span>
+      </div>
+    </div>
+  </section>
 
-  <div class="row">
-    <p class="label">Invited talks</p>
-    <div>
-      <ul class="cv">
-        <li><span class="when">2026</span><span class="what"><b>National Centre for Biological Sciences, Bangalore</b><span>Mapping genome-wide transcriptional states to bacterial defense.</span></span></li>
-        <!-- EDIT: add talks here -->
-      </ul>
-    </div>
-  </div>
+  <section class="sec">
+    <h2>Fellowships &amp; scholarships</h2>
+    <!-- EDIT: copy one .item block to add another -->
+    <div class="item"><div class="yr">2025</div><div class="it"><b>HFSP Long-Term Postdoctoral Fellowship</b> <span class="dim">&mdash; Human Frontier Science Program</span></div></div>
+    <div class="item"><div class="yr">2025</div><div class="it"><b>LSRF Postdoctoral Fellowship</b> <span class="dim">&mdash; Life Science Research Foundation</span> <span class="note">(declined)</span></div></div>
+    <div class="item"><div class="yr">2020</div><div class="it"><b>Oxford&ndash;Indira Gandhi Scholarship</b> <span class="dim">&mdash; Somerville College, University of Oxford</span></div></div>
+    <div class="item"><div class="yr">2020</div><div class="it"><b>Darwin Trust Studentship</b> <span class="dim">&mdash; Darwin Trust</span> <span class="note">(declined)</span></div></div>
+    <div class="item"><div class="yr">2019</div><div class="it"><b>Future Research Talent Award</b> <span class="dim">&mdash; Australian National University</span></div></div>
+    <div class="item"><div class="yr">2018</div><div class="it"><b>Khorana Scholarship</b> <span class="dim">&mdash; Government of India</span></div></div>
+    <div class="item"><div class="yr">2013</div><div class="it"><b>National Talent Search Examination Scholarship</b> <span class="dim">&mdash; Government of India</span></div></div>
+  </section>
 
-  <div class="row">
-    <p class="label">Teaching<br>&amp; mentoring</p>
-    <div>
-      <ul class="cv">
-        <li><span class="when">YEAR</span><span class="what"><b>Add a role here</b><span>Students supervised, courses taught, outreach.</span></span></li>
-      </ul>
-    </div>
-  </div>
+  <section class="sec">
+    <h2>Grants &amp; prizes</h2>
+    <p class="para">Harden Bursary, Biochemical Society (2024) &middot; Eurofins / Medical Sciences Division, Oxford (2023) &middot; OICSD Maria Bentevoglio Travel Award, Oxford (2022) &middot; EMBO Travel Grant (2022) &middot; Biochemical Society General Grant (2022) &middot; Koshland Conference Grant (2021) &middot; Industrial R&amp;D Funding Award, IIT Delhi (2019) &middot; Gold Student Research Award, Diabetes Technology Meeting (2018) &middot; Bronze Medal, iGEM (2017).</p>
+  </section>
 
-  <div class="row">
-    <p class="label">Methods</p>
-    <div>
-      <p>Mother-machine and multi-chamber microfluidic design and fabrication &middot; long-duration multi-channel time-lapse fluorescence microscopy &middot; barcoded reporter library construction with in-situ readout &middot; lineage tracking and image analysis &middot; stochastic and agent-based modelling.</p>
-    </div>
-  </div>
+  <section class="sec">
+    <h2>Talks &amp; conferences</h2>
+    <div class="item"><div class="yr">2026</div><div class="it">Physics of Living Matter, University of Cambridge, UK <span class="note">speaker</span></div></div>
+    <div class="item"><div class="yr">2026</div><div class="it">Collective Dynamics and Morphogenesis, University of Oxford, UK <span class="note">speaker</span></div></div>
+    <div class="item"><div class="yr">2026</div><div class="it">National Centre for Biological Sciences, Bangalore, India <span class="note">invited talk</span></div></div>
+    <div class="item"><div class="yr">2026</div><div class="it">Gordon Research Conference on Microbial Stress Responses, Boston, USA <span class="note">speaker</span></div></div>
+    <div class="item"><div class="yr">2025</div><div class="it">Gordon Research Conference on Quantitative Biology, Ventura, USA <span class="note">speaker</span></div></div>
+    <div class="item"><div class="yr">2024</div><div class="it">ARPA-H Defeating Antimicrobial Resistance, USA <span class="note">speaker</span></div></div>
+    <div class="item"><div class="yr">2024</div><div class="it">91st Harden Conference, Single Molecule Bacteriology III, UK <span class="note">speaker</span></div></div>
+    <div class="item"><div class="yr">2023</div><div class="it">Young Microbiologist Symposium, John Innes Centre, UK <span class="note">speaker</span></div></div>
+    <div class="item"><div class="yr">2022</div><div class="it">EMBO BacNet Workshop, Spain <span class="note">chair and speaker</span></div></div>
+    <div class="item"><div class="yr">2022</div><div class="it">Gordon Research Conference on Microbial Stress Responses, Boston, USA <span class="note">discussion leader</span></div></div>
+    <div class="item"><div class="yr">2022</div><div class="it">Microbiology Society Annual Conference, Belfast, UK <span class="note">poster</span></div></div>
+    <div class="item"><div class="yr">2022</div><div class="it">Multidisciplinary Approaches to AMR, Oxford, UK <span class="note">poster</span></div></div>
+    <div class="item"><div class="yr">2020</div><div class="it">IEEE Engineering in Medicine and Biology Society, Canada <span class="note">poster</span></div></div>
+    <div class="item"><div class="yr">2020</div><div class="it">Diabetes Technology Meeting, USA <span class="note">poster</span></div></div>
+    <div class="item"><div class="yr">2018</div><div class="it">Diabetes Technology Meeting, USA <span class="note">speaker</span></div></div>
+    <div class="item"><div class="yr">2020&ndash;24</div><div class="it"><span class="dim">Seminars: ARPA-H programme review &middot; Microbiology and Systems Biology seminars, Oxford &middot; Oxford India Centre for Sustainable Development &middot; Theoretical and Experimental Evolutionary Biology &middot; OxBacNet &middot; Under the Lens.</span></div></div>
+  </section>
+
+  <section class="sec">
+    <h2>Teaching &amp; mentoring</h2>
+    <div class="item"><div class="yr">2024&ndash;26</div><div class="it">Mentored graduate and high-school students, Paulsson lab, Harvard Medical School</div></div>
+    <div class="item"><div class="yr">2023&ndash;24</div><div class="it">Undergraduate admissions interviews, Brasenose College, Oxford</div></div>
+    <div class="item"><div class="yr">2022&ndash;23</div><div class="it">Undergraduate admissions interviews, Somerville College, Oxford</div></div>
+    <div class="item"><div class="yr">2021&ndash;23</div><div class="it">Undergraduate tutor, Department of Biochemistry, University of Oxford <span class="dim">&mdash; physical biochemistry, quantitative biochemistry and statistics</span></div></div>
+    <div class="item"><div class="yr">2021&ndash;23</div><div class="it">Practical demonstrator, Department of Zoology, Oxford</div></div>
+    <div class="item"><div class="yr">2021&ndash;23</div><div class="it">Fourth-year project supervisor, Department of Biochemistry, Oxford</div></div>
+    <div class="item"><div class="yr">2021</div><div class="it">Preparation for Learning and Teaching at Oxford certification</div></div>
+    <div class="item"><div class="yr">2019&ndash;20</div><div class="it">Undergraduate teaching assistant, Introduction to Biology, IIT Delhi</div></div>
+    <div class="item"><div class="yr">2016&ndash;19</div><div class="it">Volunteer teacher, Munirka Teaching Project, IIT Delhi</div></div>
+  </section>
+
+  <section class="sec">
+    <h2>Service &amp; outreach</h2>
+    <div class="item"><div class="yr">2025&ndash;</div><div class="it">Organiser, Young Biophysicists Meetings</div></div>
+    <div class="item"><div class="yr">2022&ndash;</div><div class="it">Reviewer <span class="dim">&mdash; <i>Science Advances</i>, <i>Current Microbiology</i>, IFAC conferences</span></div></div>
+    <div class="item"><div class="yr">2023</div><div class="it">Third prize, Oxford Biochemistry scientific imaging competition</div></div>
+    <div class="item"><div class="yr">2021&ndash;22</div><div class="it">Graduate course representative, Department of Biochemistry, Oxford</div></div>
+    <div class="item"><div class="yr">2020&ndash;22</div><div class="it">Departmental open days and the IF Oxford science festival</div></div>
+    <div class="item"><div class="yr">2019&ndash;20</div><div class="it">Convener, Chemical Engineering, IIT Delhi</div></div>
+  </section>
+
+  <section class="sec">
+    <h2>Methods</h2>
+    <p class="para">Mother-machine and multi-chamber microfluidic design and fabrication &middot; bacterial genetics &middot; long-duration multi-channel time-lapse fluorescence microscopy &middot; barcoded reporter library construction with in-situ readout &middot; lineage tracking and image analysis &middot; mathematical modelling and simulation.</p>
+  </section>
 
 </main>
 
@@ -97,8 +184,8 @@
 <footer class="foot">
   <div class="foot-inner">
     <span>Divya Choudhary &middot; Boston, MA</span>
-    <span><a href="mailto:YOUR-EMAIL@example.com">YOUR-EMAIL@example.com</a></span>
-    <span><a href="https://scholar.google.com/citations?hl=en&amp;user=u7_5nbUAAAAJ">Scholar</a> &middot; <a href="https://github.com/YOUR-USERNAME">GitHub</a></span>
+    <span><a href="mailto:divyachoudhary@g.harvard.edu">divyachoudhary@g.harvard.edu</a></span>
+    <span><a href="https://scholar.google.com/citations?hl=en&amp;user=u7_5nbUAAAAJ">Scholar</a> &middot; <a href="https://orcid.org/0000-0002-8401-9037">ORCID</a></span>
   </div>
 </footer>
 
