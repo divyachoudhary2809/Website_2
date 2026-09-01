@@ -2,17 +2,48 @@
 <html lang="en">
 <head>
 <title>Publications — Divya Choudhary</title>
-<meta name="description" content="Peer-reviewed papers and preprints.">
+<meta name="description" content="Peer-reviewed papers, reviews and manuscripts in preparation.">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;1,6..72,300;1,6..72,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+
+<style>
+/* ---------------------------------------------------------------
+   Publication list. Same layout language as the CV page: section
+   rules, a year gutter, left-aligned under the masthead name.
+   Scoped here so style.css stays untouched.
+   --------------------------------------------------------------- */
+.pubs-page .sec, .pubs-page .hero{max-width:48rem}
+.pubs-page .hero{padding:clamp(2rem,5vw,3.2rem) 0 1.6rem}
+
+.sec{margin:0 0 2.2rem}
+.sec h2{
+  font-family:var(--mono); font-size:.67rem; font-weight:500;
+  letter-spacing:.2em; text-transform:uppercase; color:var(--muted);
+  margin:0 0 .3rem; padding-bottom:.4rem; border-bottom:1px solid var(--rule);
+}
+.pub{display:grid; grid-template-columns:4.4rem minmax(0,1fr); gap:1.4rem; padding:.85rem 0}
+.pub + .pub{border-top:1px solid rgba(0,0,0,.06)}
+.pub .yr{font-family:var(--mono); font-size:.7rem; letter-spacing:.04em;
+         color:var(--muted); padding-top:.42rem; white-space:nowrap}
+.pub .t{font-size:1.02rem; line-height:1.38}
+.pub .a{display:block; color:var(--muted); font-size:.9rem; line-height:1.45; margin-top:.24rem}
+.pub .a b{font-weight:500; color:var(--ink)}
+.pub .v{display:block; font-family:var(--mono); font-size:.66rem; letter-spacing:.14em;
+        text-transform:uppercase; color:var(--muted); margin-top:.34rem}
+.pub .v.prep{color:var(--accent-2)}
+@media (max-width:560px){
+  .pub{grid-template-columns:1fr; gap:.15rem}
+  .pub .yr{padding-top:0}
+}
+</style>
 </head>
 <body>
 
-<!-- ===== header: same on every page. Edit the name here and in the other files. ===== -->
+<!-- ===== header: same on every page ===== -->
 <header class="site">
   <div class="site-inner">
     <a class="site-name" href="index.html">Divya&nbsp;Choudhary</a>
@@ -25,69 +56,188 @@
 </header>
 <div class="trenches" aria-hidden="true"></div>
 
-<main class="wrap">
+<main class="wrap pubs-page">
+
   <section class="hero">
     <h1>Publications</h1>
-    <p class="lede">Newest first. Full list on <a href="https://scholar.google.com/citations?hl=en&amp;user=u7_5nbUAAAAJ">Google Scholar</a>.</p>
+    <p class="lede">Also on <a href="https://scholar.google.com/citations?hl=en&amp;user=u7_5nbUAAAAJ">Google Scholar</a> and <a href="https://orcid.org/0000-0002-8401-9037">ORCID</a>.</p>
   </section>
 
-  <div class="row">
-    <p class="label">Papers</p>
-    <div>
-  <!-- EDIT: to add a paper, copy one whole <li> ... </li> block and change the text.
-       No link yet? Delete the <a href="..."> and </a> and keep the plain title. -->
-  <ul class="pubs">
-    <li>
-      <div class="pub-title">Structural inheritance of motors coordinates the decision to swim across generations in <i class="gene">E.&nbsp;coli</i></div>
-      <span class="authors">Choudhary D, Goulev Y, Olsman N, Keegstra JM, Garner E, Justman Q, Cluzel P, Paulsson J</span>
-      <span class="venue review">Manuscript under review</span>
-    </li>
-    <li>
-      <div class="pub-title">Division of labor during bacterial warfare</div>
-      <span class="authors">Choudhary D, Goulev Y, Sanchez C, Justman Q, Paulsson J, Foster KR</span>
-      <span class="venue review">Manuscript under review</span>
-    </li>
-    <li>
-      <div class="pub-title"><a href="https://www.cell.com/cell-reports/fulltext/S2211-1247(26)00044-6">Unveiling hidden variables in stressed bacteria</a></div>
-      <span class="authors">Choudhary D, Vincent MS</span>
-      <span class="venue">Cell Reports &middot; 2026</span>
-    </li>
-    <li>
-      <div class="pub-title"><a href="https://doi.org/10.1101/2025.08.06.668869">Quantitative single-cell imaging of efflux pump heterogeneity and antibiotic response dynamics</a></div>
-      <span class="venue">bioRxiv preprint &middot; 2025</span>
-    </li>
-    <li>
-      <div class="pub-title"><a href="https://doi.org/10.1016/j.cels.2024.10.003">The master regulator OxyR orchestrates bacterial oxidative stress response genes in space and time</a></div>
-      <span class="authors">Choudhary D, Foster KR, Uphoff S</span>
-      <span class="venue">Cell Systems &middot; 2024</span>
-    </li>
-    <li>
-      <div class="pub-title"><a href="https://doi.org/10.1016/j.cub.2023.11.002">Chaos in a bacterial stress response</a></div>
-      <span class="authors">Choudhary D, Foster KR, Uphoff S</span>
-      <span class="venue">Current Biology &middot; 2023</span>
-    </li>
-    <li>
-      <div class="pub-title"><a href="https://doi.org/10.1016/j.celrep.2023.112168">Phenotypic heterogeneity in the bacterial oxidative stress response is driven by cell&ndash;cell interactions</a></div>
-      <span class="authors">Choudhary D, Lagage V, Foster KR, Uphoff S</span>
-      <span class="venue">Cell Reports &middot; 2023</span>
-    </li>
-    <li>
-      <div class="pub-title">Digging deeper in the biofilm</div>
-      <span class="authors">Choudhary D, Cassaro CJ</span>
-      <span class="venue">Nature Reviews Microbiology &middot; 2021</span>
-    </li>
-  </ul>
-    </div>
-  </div>
+  <!-- ============================================================
+       EDIT: to add a paper, copy one whole <div class="pub"> block.
+       No link yet? Delete the <a href="..."> and </a>, keep the title.
+       ============================================================ -->
 
-</main>
+  <section class="sec">
+    <h2>In preparation</h2>
+
+    <div class="pub">
+      <div class="yr"></div>
+      <div>
+        <div class="t">Transcription states predict cell fate</div>
+        <span class="a"><b>Choudhary D</b>, Olsman N, Garner E, Justman Q, Paulsson J</span>
+        <span class="v prep">Manuscript in preparation</span>
+      </div>
+    </div>
+
+    <div class="pub">
+      <div class="yr"></div>
+      <div>
+        <div class="t">Structural inheritance of motors coordinates the decision to swim across generations in <i class="gene">E.&nbsp;coli</i></div>
+        <span class="a"><b>Choudhary D</b>, Goulev Y, Olsman N, Sanchez C, Keegstra JM, Garner E, Justman Q, Cluzel P, Paulsson J</span>
+        <span class="v prep">Manuscript in preparation</span>
+      </div>
+    </div>
+
+    <div class="pub">
+      <div class="yr"></div>
+      <div>
+        <div class="t">Division of labor during bacterial warfare</div>
+        <span class="a"><b>Choudhary D</b>, Goulev Y, Sanchez C, Justman Q, Paulsson J, Foster KR</span>
+        <span class="v prep">Manuscript in preparation</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <h2>Publications</h2>
+
+    <div class="pub">
+      <div class="yr">2026</div>
+      <div>
+        <div class="t"><a href="https://www.cell.com/cell-reports/fulltext/S2211-1247(26)00044-6">Unveiling hidden variables in stressed bacteria</a></div>
+        <span class="a"><b>Choudhary D</b>, Vincent MS</span>
+        <span class="v">Cell Reports</span>
+      </div>
+    </div>
+
+    <div class="pub">
+      <div class="yr">2026</div>
+      <div>
+        <!-- EDIT: add the DOI link when it is available -->
+        <div class="t">High growth rates can promote persister cell formation in <i class="gene">Pseudomonas aeruginosa</i></div>
+        <span class="a">Davies S, <b>Choudhary D</b>, et al.</span>
+        <span class="v">Proceedings of the Royal Society B</span>
+      </div>
+    </div>
+
+    <div class="pub">
+      <div class="yr">2024</div>
+      <div>
+        <div class="t"><a href="https://doi.org/10.1016/j.cels.2024.10.003">The master regulator OxyR orchestrates bacterial oxidative stress response genes in space and time</a></div>
+        <span class="a"><b>Choudhary D</b>, Foster KR, Uphoff S</span>
+        <span class="v">Cell Systems</span>
+      </div>
+    </div>
+
+    <div class="pub">
+      <div class="yr">2023</div>
+      <div>
+        <div class="t"><a href="https://doi.org/10.1016/j.cub.2023.11.002">Chaos in a bacterial stress response</a></div>
+        <span class="a"><b>Choudhary D</b>, Foster KR, Uphoff S</span>
+        <span class="v">Current Biology</span>
+      </div>
+    </div>
+
+    <div class="pub">
+      <div class="yr">2023</div>
+      <div>
+        <div class="t"><a href="https://doi.org/10.1016/j.celrep.2023.112168">Phenotypic heterogeneity in the bacterial oxidative stress response is driven by cell&ndash;cell interactions</a></div>
+        <span class="a"><b>Choudhary D</b>, Lagage V, Foster KR, Uphoff S</span>
+        <span class="v">Cell Reports</span>
+      </div>
+    </div>
+
+
+    <div class="pub">
+      <div class="yr">2022</div>
+      <div>
+        <div class="t">Contrasting roles for G-quadruplexes in regulating human Bcl-2 and virus homologues KSHV KS-Bcl-2 and EBV BHRF1</div>
+        <span class="a">Kumar S, Ramamurthy C, <b>Choudhary D</b>, et al.</span>
+        <span class="v">Scientific Reports</span>
+      </div>
+    </div>
+
+    <div class="pub">
+      <div class="yr">2021</div>
+      <div>
+        <div class="t">Vitamin D regulates HBV replication through Vitamin D Receptor Elements in the HBV core promoter</div>
+        <span class="a">Ahluwalia S, <b>Choudhary D</b>, et al.</span>
+        <span class="v">Journal of Biological Chemistry</span>
+      </div>
+    </div>
+
+    <div class="pub">
+      <div class="yr">2021</div>
+      <div>
+        <div class="t">Activity detection and classification from wristband accelerometer data collected on people with type 1 diabetes in free-living conditions</div>
+        <span class="a"><b>Choudhary D</b>, et al.</span>
+        <span class="v">Computers in Biology and Medicine</span>
+      </div>
+    </div>
+
+    <div class="pub">
+      <div class="yr">2021</div>
+      <div>
+        <div class="t">Fitness barriers to spread of colistin-resistant <i class="gene">Klebsiella pneumoniae</i> overcome by establishing niche in a patient population with elevated colistin use</div>
+        <span class="a">Lapp Z, Han JH, <b>Choudhary D</b>, et al.</span>
+        <span class="v">medRxiv preprint</span>
+      </div>
+    </div>
+
+
+    <div class="pub">
+      <div class="yr">2021</div>
+      <div>
+        <div class="t"><a href="https://www.nature.com/articles/s41579-021-00584-x">Digging deeper in the biofilm</a></div>
+        <span class="a"><b>Choudhary D</b>, Cassaro CJ</span>
+        <span class="v">Nature Reviews Microbiology</span>
+      </div>
+    </div>
+
+    <div class="pub">
+      <div class="yr">2020</div>
+      <div>
+        <div class="t">Analysis of G-quadruplexes upstream of herpesvirus miRNAs: evidence of G-quadruplex mediated regulation of the KSHV miR-K12-1-9,11 cluster</div>
+        <span class="a">Kumar S, <b>Choudhary D</b>, et al.</span>
+        <span class="v">BMC Molecular and Cell Biology</span>
+      </div>
+    </div>
+
+    <div class="pub">
+      <div class="yr">2020</div>
+      <div>
+        <div class="t">EDA-sense: dynamic feedback control of sympathetic arousal</div>
+        <span class="a"><b>Choudhary D</b>, Cescon M</span>
+        <span class="v">3rd IFAC Conference on Cyber-Physical &amp; Human Systems</span>
+      </div>
+    </div>
+
+    <div class="pub">
+      <div class="yr">2020</div>
+      <div>
+        <div class="t">Neurological status classification using a convolutional neural network</div>
+        <span class="a">Jaloli M, <b>Choudhary D</b>, et al.</span>
+        <span class="v">3rd IFAC Conference on Cyber-Physical &amp; Human Systems</span>
+      </div>
+    </div>
+
+    <div class="pub">
+      <div class="yr">2020</div>
+      <div>
+        <div class="t">TIPS for protein engineering: tracking interactions over protein surfaces</div>
+        <span class="v">CSIRO repository</span>
+      </div>
+    </div>
+  </section>
+ 
 
 <!-- ===== footer: same on every page ===== -->
 <footer class="foot">
   <div class="foot-inner">
     <span>Divya Choudhary &middot; Boston, MA</span>
-    <span><a href="mailto:YOUR-EMAIL@example.com">YOUR-EMAIL@example.com</a></span>
-    <span><a href="https://scholar.google.com/citations?hl=en&amp;user=u7_5nbUAAAAJ">Scholar</a> &middot; <a href="https://github.com/YOUR-USERNAME">GitHub</a></span>
+    <span><a href="mailto:divyachoudhary@g.harvard.edu">divyachoudhary@g.harvard.edu</a></span>
+    <span><a href="https://scholar.google.com/citations?hl=en&amp;user=u7_5nbUAAAAJ">Scholar</a> &middot; <a href="https://orcid.org/0000-0002-8401-9037">ORCID</a></span>
   </div>
 </footer>
 
