@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>Research — Divya Choudhary</title>
+<meta name="description" content="Structural memory, sacrificial lysis, and genome-wide single-cell dynamics in bacteria.">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;1,6..72,300;1,6..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===== header: same on every page. Edit the name here and in the other files. ===== -->
+<header class="site">
+  <div class="site-inner">
+    <a class="site-name" href="index.html">Divya&nbsp;Choudhary</a>
+    <nav class="site-nav">
+      <a href="research.html" class="here">Research</a>
+      <a href="publications.html">Publications</a>
+      <a href="cv.html">CV</a>
+    </nav>
+  </div>
+</header>
+<div class="trenches" aria-hidden="true"></div>
+
+<main class="wrap">
+  <section class="hero">
+    <h1>Research</h1>
+    <p class="lede">Three threads, one question: how does a cell make a decision it cannot take back, and why do so few cells make it?</p>
+  </section>
+
+  <div class="row">
+    <p class="label">Structural memory</p>
+    <div>
+      <h2>A partially built machine is a form of inheritance</h2>
+      <!-- EDIT -->
+      <p>Wild-type cells activate the flagellar cascade in stochastic pulses, and almost all of those pulses go nowhere. Yet sisters and cousins often begin swimming within minutes of one another. The coordination follows the family tree rather than the neighbourhood, so it is not a diffusing signal.</p>
+      <p>Commitment turns out to be set not by how much a cell expresses but by how fast. Rapid expression commits one cell, alone, within a generation. Slow expression cannot carry any single cell over the line &mdash; so partially assembled structures partition at division and descendants keep building on what they were given, until several relatives cross threshold together. The machine being assembled is the memory.</p>
+
+      <figure class="plate">
+        <img src="assets/lineage.svg" alt="Lineage tree in which basal bodies accumulate across four generations">
+        <figcaption><b>Four generations from one founder.</b> Ring size shows structures carried by each cell.
+          <span class="key"><i style="background:#f5d64e"></i>committed to swim</span>
+          <span class="key"><i style="background:#3a4753"></i>below threshold</span>
+        </figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <div class="row">
+    <p class="label">Sacrifice</p>
+    <div>
+      <h2>The dose is fixed; only the frequency can be tuned</h2>
+      <!-- EDIT -->
+      <p>Colicins leave the cell only when the cell breaks open. Roughly one attacker per hundred lyses each generation. Activation does not commit a cell to rupture &mdash; lysis is a separate decision, gated at a threshold so far above ordinary expression that a lysing cell carries orders of magnitude more toxin than any survivor, and promoter strength does not move it.</p>
+      <p>In a well-mixed flask this buys nothing over uniform secretion. In a flushed, patch-sized habitat it is decisive: one burst clears the neighbourhood before flow can wash the toxin out. There is a ceiling, though. Toxin from one death lowers the barrier for clonemates, so a lineage that lyses too readily recruits itself into extinction &mdash; clearing a patch it can no longer colonise.</p>
+
+      <figure class="plate">
+        <img src="assets/patch.svg" alt="Simulated chamber in which one lysis event clears the surrounding susceptible cells">
+        <figcaption><b>One lysis event, minutes later.</b>
+          <span class="key"><i style="background:#45d7ec"></i>attacker</span>
+          <span class="key"><i style="background:#8593a0"></i>susceptible</span>
+          <span class="key"><i style="background:#ff5c87"></i>intoxicated</span>
+        </figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <div class="row">
+    <p class="label">Scale</p>
+    <div>
+      <h2>Single-cell dynamics exist for about one percent of genes</h2>
+      <!-- EDIT -->
+      <p>Bulk transcriptomics gives every gene a mean. It cannot say how many cells expressed it, at what level, or for how long &mdash; and those are the quantities that decide which cell survives a drug. So I built a barcoded transcriptional reporter library spanning the <i class="gene">E.&nbsp;coli</i> promoterome, grown as a pool, phenotyped by time-lapse and then genotyped in place by reading the barcodes.</p>
+      <p>The inversion I care about most: not which cells survive, but <b>which cells die first, and what they were expressing beforehand</b>. Those genes are drug-sensitising targets hiding in plain sight.</p>
+
+      <figure class="plate">
+        <img src="assets/atlas.svg" alt="Map of promoters by mean expression against cell-to-cell variability">
+        <figcaption><b>Every promoter, placed by mean and variability.</b>
+          <span class="key"><i style="background:#ff5c87"></i>expression predicts earlier death</span>
+        </figcaption>
+      </figure>
+    </div>
+  </div>
+
+</main>
+
+<!-- ===== footer: same on every page ===== -->
+<footer class="foot">
+  <div class="foot-inner">
+    <span>Divya Choudhary &middot; Boston, MA</span>
+    <span><a href="mailto:YOUR-EMAIL@example.com">YOUR-EMAIL@example.com</a></span>
+    <span><a href="https://scholar.google.com/citations?hl=en&amp;user=u7_5nbUAAAAJ">Scholar</a> &middot; <a href="https://github.com/YOUR-USERNAME">GitHub</a></span>
+  </div>
+</footer>
+
+</body>
+</html>
